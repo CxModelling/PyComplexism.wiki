@@ -1,0 +1,1 @@
+The parameter core (PC) manages the values and probabilistic distributions of a model. The PC control all parameters of dynamics and some mutable variable in simulation.  
