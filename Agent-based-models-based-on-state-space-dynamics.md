@@ -1,0 +1,1 @@
+The most common and well-developed module is the State-Space Agent-Based Model (StSpABM). In StSpABM, every agent has a state-space model, which governing state transitioning, inside. Based on the state-space model, agents find their time to the next events. 
